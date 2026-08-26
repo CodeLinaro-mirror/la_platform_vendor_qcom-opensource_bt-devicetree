@@ -50,6 +50,7 @@ endif
 
 ifeq ($(CONFIG_ARCH_QTI_VM),y)
 dtbo-y += sa8787p-gunyah-vm-bt.dtbo
+dtbo-y += sa8787p-gunyah-vm-bt-secondary.dtbo
 dtbo-y += sa8787p-la-vm-bt.dtbo
 dtbo-y += sa8787p-la-vm-bt-secondary.dtbo
 endif
