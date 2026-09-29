@@ -33,6 +33,7 @@ endif
 
 ifeq ($(CONFIG_ARCH_SHIKRA),y)
 dtbo-y += shikra-bt.dtbo
+dtbo-y += shikra-iqs-bt.dtbo
 dtbo-y += shikra-wcn7760-bt-evk.dtbo
 endif
 
